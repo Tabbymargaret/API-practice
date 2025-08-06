@@ -10,9 +10,9 @@ import './App.css'
 function App() {
   return (
     <>
-      {/* <div>
+      <div>
         <h1>Welcome to my Application</h1>
-      </div> */}
+      </div>
       <Navbar/>
       <Routes>
         <Route path="/" element={<Home />} />
