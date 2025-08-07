@@ -1,0 +1,27 @@
+.navbar
+{
+    display: flex;
+    justify-content: space-around;
+    background-color: #333;
+    padding: 10px;
+    color: white;
+    text-decoration: none;
+}
+.navbar li {
+  margin: 0 10px;
+    list-style: none;
+    text-decoration: none;
+    cursor: pointer;
+}
+.navbar li:hover {
+    text-decoration: underline;
+    transform: scale(1.1);
+    transition: color 0.3s ease, transform 0.3s ease;
+}
+.navbar a {
+    color: white;
+    text-decoration: none;
+}
+.navbar a:hover {
+    color: #0366d6;
+}
